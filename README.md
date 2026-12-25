@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,45:1e3a8a,100:0891b2&height=195&section=header&text=M.%20Awais%20Khan&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Computer%20Vision&descAlignY=60&descAlign=50" alt="M. Awais Khan Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,45:1e3a8a,100:0891b2&height=195&section=header&text=M.%20Awais%20Khan&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Agent-Based%20Modeling&descAlignY=60&descAlign=50" alt="M. Awais Khan Banner" />
 
 <br>
 
@@ -15,7 +15,7 @@
 
 <br><br>
 
-> *"Turning deep learning research, computer vision, and full-stack architecture into sharp, real-world systems."*
+> *"Turning deep learning research, agent-based modeling, and full-stack architecture into sharp, real-world systems."*
 
 </div>
 
@@ -23,9 +23,9 @@
 
 ## About Me
 
-I am an **AI Engineer & Full-Stack Developer** focused on bridging machine learning research with production-ready software. Alongside engineering computer vision pipelines, predictive models, and scalable web apps, I lead campus initiatives and manage real-world operations.
+I am an **AI Engineer & Full-Stack Developer** focused on bridging machine learning research with production-ready software. Alongside engineering agent-based simulations, predictive models, and scalable web apps, I lead campus initiatives and manage real-world operations.
 
-- **AI & Computer Vision:** Deep learning, neural networks, NLP, OpenCV, MediaPipe, medical image classification, and predictive analytics.
+- **AI & Agent-Based Modeling:** Multi-agent simulations, autonomous decision systems, deep learning, neural networks, NLP, medical image classification, and predictive analytics.
 - **Full-Stack Engineering:** Responsive web applications and RESTful APIs using React, Next.js, Flask, FastAPI, Django, Node.js, and Tailwind CSS.
 - **Systems & Execution:** End-to-end data pipelines, model optimization, operations management, and growth-focused product execution.
 - **Leadership & Writing:** Research reports, technical documentation, event direction, and society leadership.
@@ -43,8 +43,6 @@ I am an **AI Engineer & Full-Stack Developer** focused on bridging machine learn
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
@@ -100,10 +98,10 @@ I am an **AI Engineer & Full-Stack Developer** focused on bridging machine learn
 
 | System / Project | Domain | Highlights |
 | :--- | :--- | :--- |
+| **Agent-Based Simulation Frameworks** | Agent-Based Modeling | Multi-agent interaction dynamics, emergent behavior & scenario testing |
 | **Medical Imaging AI** | Deep Learning | Automated diagnostics & high-accuracy image classification |
 | **Heart Disease Prediction System** | Applied ML | Risk modeling evaluated via Accuracy, Precision & Recall with visual UI |
 | **AI Assistant for Differently-Abled Users** | Accessibility AI | Speech + text interaction with smart automation workflows |
-| **Interactive Air Canvas** | Computer Vision | Real-time hand-gesture tracking via OpenCV & MediaPipe + web backend |
 | **Stock Exchange Prediction Model** | Time Series | Regression & forecasting models tuned for trend accuracy |
 | **Full-Stack Educational Portals** | Web Engineering | Fast, accessible, responsive platforms built for scale |
 
@@ -126,5 +124,5 @@ I am an **AI Engineer & Full-Stack Developer** focused on bridging machine learn
 </div>
 
 <div align="center">
-  <sub>Fluent in <b>English</b> • <b>Urdu</b> • <b>Punjabi</b> &nbsp;|&nbsp; Open to AI/ML research, open-source builds, internships & full-stack roles</sub>
+  <sub>Fluent in <b>English</b> • <b>Urdu</b> • <b>Punjabi</b> &nbsp;|&nbsp; Open to AI/ML research, agent-based systems, open-source builds & full-stack roles</sub>
 </div>
